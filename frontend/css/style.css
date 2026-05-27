@@ -1,0 +1,12 @@
+body {
+    background-color: #f5f7fb;
+}
+
+.form-card {
+    max-width: 600px;
+}
+
+.action-btns {
+    display: flex;
+    gap: 8px;
+}
